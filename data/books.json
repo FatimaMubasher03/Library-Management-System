@@ -1,0 +1,10 @@
+{
+    "1": {
+        "id": "1",
+        "title": "pf",
+        "author": "martin",
+        "genre": "programming",
+        "year": "2009",
+        "is_issued": false
+    }
+}
